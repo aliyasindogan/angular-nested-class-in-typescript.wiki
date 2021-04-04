@@ -1,0 +1,1 @@
+![](https://github.com/aliyasindogan/angular-nested-class-in-typescript/blob/master/src/assets/img/screenshot.PNG)
